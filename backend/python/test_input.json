@@ -1,0 +1,65 @@
+{
+    "depot": {
+        "lat": 40.7128,
+        "lng": -74.0060
+    },
+    "vehicles": [
+        {
+            "id": 1,
+            "maxVolume": 100,
+            "maxWeight": 500
+        },
+        {
+            "id": 2,
+            "maxVolume": 150,
+            "maxWeight": 750
+        }
+    ],
+    "shipments": [
+        {
+            "id": 1,
+            "lat": 40.7589,
+            "lng": -73.9851,
+            "volume": 20,
+            "weight": 50,
+            "address": "Times Square, Manhattan",
+            "shopifyOrderId": "ORD-001"
+        },
+        {
+            "id": 2,
+            "lat": 40.7614,
+            "lng": -73.9776,
+            "volume": 15,
+            "weight": 30,
+            "address": "Central Park South",
+            "shopifyOrderId": "ORD-002"
+        },
+        {
+            "id": 3,
+            "lat": 40.7484,
+            "lng": -73.9857,
+            "volume": 25,
+            "weight": 60,
+            "address": "Empire State Building",
+            "shopifyOrderId": "ORD-003"
+        },
+        {
+            "id": 4,
+            "lat": 40.7061,
+            "lng": -74.0087,
+            "volume": 18,
+            "weight": 40,
+            "address": "World Trade Center",
+            "shopifyOrderId": "ORD-004"
+        },
+        {
+            "id": 5,
+            "lat": 40.7580,
+            "lng": -73.9855,
+            "volume": 22,
+            "weight": 55,
+            "address": "Broadway Theater District",
+            "shopifyOrderId": "ORD-005"
+        }
+    ]
+}
