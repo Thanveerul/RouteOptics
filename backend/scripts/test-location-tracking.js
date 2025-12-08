@@ -12,7 +12,7 @@ const mockGPSUpdates = [
     {
         driver_id: 1,
         latitude: 40.7589,
-        lng: -73.9851,
+        longitude: -73.9851,
         timestamp: new Date().toISOString(),
         accuracy: 5.0,
         speed: 0,

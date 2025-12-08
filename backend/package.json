@@ -9,6 +9,8 @@
     "db:migrate": "node scripts/migrate.js",
     "test:vrp": "node scripts/test-vrp.js",
     "seed:test": "node scripts/seed-test-data.js",
+    "seed:neon": "node scripts/seed-neon-data.js",
+    "setup:neon": "copy .env.neon .env",
     "setup:python": "cd python && pip install -r requirements.txt",
     "test:shopify": "node scripts/test-shopify-sync.js",
     "test:location": "node scripts/test-location-tracking.js"
